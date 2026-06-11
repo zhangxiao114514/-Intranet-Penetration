@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Build directories
+x64/
+Debug/
+Release/
+bin/
+obj/
+
+# Other
+*.log
+.DS_Store
+Thumbs.db
